@@ -8,3 +8,11 @@ cũng như không được sử dụng các từ khóa này trong bài làm: vec
 
 #include <iostream>
 using namespace std;
+
+int main()
+{
+
+
+
+    return 0;
+}
