@@ -41,6 +41,21 @@ Node* insertNode(Node* root, int x){
     return root;
 }
 
+//đếm số node có 2 node con
+int count(Node* root){
+    if(root == nullptr){
+        return 0;
+    }
+
+    int current;
+    if(root->left != nullptr && root->right != nullptr){
+        current = 1;
+    }
+
+    return current + count(root->left) + count(root->right);
+
+}
+
 
 int main()
 {
